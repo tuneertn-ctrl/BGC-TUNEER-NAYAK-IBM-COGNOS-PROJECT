@@ -1,0 +1,501 @@
+Order_ID,Order_Date,Month,Month_Num,Quarter,Region,City,Business_Segment,Brand,Sales_Channel,Units_Sold,Discount_INR,Sales_Amount_INR,Profit_INR
+TTN-2026-0001,2026-01-01,Jan,1,Q1 2026,West,Ahmedabad,Watches & Wearables,Fastrack,Brand Store,11,3537.35,25721.2,4866.2
+TTN-2026-0002,2026-01-02,Jan,1,Q1 2026,North,Delhi NCR,Jewellery,CaratLane,Multi-Brand Retail,5,6124.14,139070.43,17100.96
+TTN-2026-0003,2026-01-02,Jan,1,Q1 2026,South,Chennai,Jewellery,Tanishq,Brand Store,1,1760.82,71329.0,9494.31
+TTN-2026-0004,2026-01-04,Jan,1,Q1 2026,West,Mumbai,Jewellery,Tanishq,Brand Store,5,9302.59,290703.4,34823.77
+TTN-2026-0005,2026-01-08,Jan,1,Q1 2026,West,Mumbai,Watches & Wearables,Titan Watches,Brand Store,15,14172.0,78721.27,15350.29
+TTN-2026-0006,2026-01-09,Jan,1,Q1 2026,East,Kolkata,Watches & Wearables,Fastrack,Online / D2C,14,3491.35,32660.07,6180.89
+TTN-2026-0007,2026-01-09,Jan,1,Q1 2026,South,Bengaluru,Jewellery,Tanishq,Online / D2C,1,2882.16,57968.79,7487.66
+TTN-2026-0008,2026-01-11,Jan,1,Q1 2026,West,Pune,EyeCare,Titan Eye+,Online / D2C,3,1312.06,9494.46,1722.38
+TTN-2026-0009,2026-01-13,Jan,1,Q1 2026,West,Pune,Jewellery,Mia by Tanishq,Online / D2C,2,1407.85,32764.56,4718.43
+TTN-2026-0010,2026-01-13,Jan,1,Q1 2026,South,Hyderabad,Watches & Wearables,Titan Watches,Brand Store,8,4630.64,48332.41,11311.94
+TTN-2026-0011,2026-01-13,Jan,1,Q1 2026,West,Ahmedabad,Jewellery,Tanishq,Brand Store,5,20066.55,357265.84,37844.28
+TTN-2026-0012,2026-01-14,Jan,1,Q1 2026,South,Hyderabad,Emerging Businesses,Taneira,Multi-Brand Retail,4,6004.47,35111.65,7674.53
+TTN-2026-0013,2026-01-17,Jan,1,Q1 2026,North,Delhi NCR,Jewellery,Tanishq,Brand Store,5,10142.87,324149.48,37208.58
+TTN-2026-0014,2026-01-18,Jan,1,Q1 2026,South,Hyderabad,Emerging Businesses,Skinn,Brand Store,5,1692.49,10139.63,2272.15
+TTN-2026-0015,2026-01-21,Jan,1,Q1 2026,West,Pune,EyeCare,Titan Eye+,Brand Store,11,4940.67,30451.67,5616.82
+TTN-2026-0016,2026-01-22,Jan,1,Q1 2026,South,Chennai,EyeCare,Titan Eye+,Brand Store,8,3343.04,27308.04,4929.12
+TTN-2026-0017,2026-01-22,Jan,1,Q1 2026,South,Bengaluru,Emerging Businesses,Taneira,Brand Store,9,11986.71,81243.39,15712.97
+TTN-2026-0018,2026-01-22,Jan,1,Q1 2026,West,Pune,Jewellery,CaratLane,Online / D2C,2,1329.21,53520.27,5780.17
+TTN-2026-0019,2026-01-22,Jan,1,Q1 2026,North,Delhi NCR,EyeCare,Titan Eye+,Brand Store,2,780.71,5408.9,1040.42
+TTN-2026-0020,2026-01-23,Jan,1,Q1 2026,South,Bengaluru,Jewellery,Tanishq,Brand Store,2,7846.59,129821.24,18036.36
+TTN-2026-0021,2026-01-23,Jan,1,Q1 2026,West,Ahmedabad,Emerging Businesses,Skinn,Brand Store,5,1802.53,11618.13,2854.15
+TTN-2026-0022,2026-01-26,Jan,1,Q1 2026,South,Hyderabad,Jewellery,CaratLane,Brand Store,3,5403.93,75521.07,9340.93
+TTN-2026-0023,2026-01-27,Jan,1,Q1 2026,East,Kolkata,Emerging Businesses,Taneira,Brand Store,11,7558.16,109098.82,22926.67
+TTN-2026-0024,2026-01-28,Jan,1,Q1 2026,West,Ahmedabad,Emerging Businesses,Taneira,Brand Store,9,7134.33,80242.89,17960.0
+TTN-2026-0025,2026-01-28,Jan,1,Q1 2026,North,Delhi NCR,Jewellery,CaratLane,Brand Store,4,4726.9,94392.34,10120.48
+TTN-2026-0026,2026-01-30,Jan,1,Q1 2026,South,Hyderabad,Jewellery,CaratLane,Brand Store,3,1968.06,85606.47,10802.62
+TTN-2026-0027,2026-01-30,Jan,1,Q1 2026,South,Bengaluru,Watches & Wearables,Fastrack,Multi-Brand Retail,15,5836.15,35875.75,6622.51
+TTN-2026-0028,2026-01-30,Jan,1,Q1 2026,West,Mumbai,Watches & Wearables,Sonata,Brand Store,2,374.3,2332.1,328.73
+TTN-2026-0029,2026-01-30,Jan,1,Q1 2026,West,Pune,Watches & Wearables,Titan Watches,Multi-Brand Retail,11,8533.36,54005.18,10938.96
+TTN-2026-0030,2026-01-31,Jan,1,Q1 2026,East,Kolkata,Watches & Wearables,Fastrack,Online / D2C,11,4869.92,30375.03,6029.59
+TTN-2026-0031,2026-02-02,Feb,2,Q1 2026,North,Delhi NCR,Jewellery,Tanishq,Brand Store,3,9414.02,188140.26,24639.12
+TTN-2026-0032,2026-02-02,Feb,2,Q1 2026,North,Delhi NCR,Jewellery,CaratLane,Brand Store,1,1572.03,25071.98,3317.78
+TTN-2026-0033,2026-02-03,Feb,2,Q1 2026,West,Pune,Watches & Wearables,Titan Watches,Brand Store,4,2275.39,19150.68,3967.01
+TTN-2026-0034,2026-02-04,Feb,2,Q1 2026,East,Kolkata,EyeCare,Titan Eye+,Brand Store,7,2086.69,21176.44,4393.75
+TTN-2026-0035,2026-02-04,Feb,2,Q1 2026,South,Hyderabad,Jewellery,Mia by Tanishq,Brand Store,5,4194.67,99826.58,17821.19
+TTN-2026-0036,2026-02-04,Feb,2,Q1 2026,North,Delhi NCR,Emerging Businesses,Taneira,Brand Store,8,6342.0,66922.28,15133.44
+TTN-2026-0037,2026-02-04,Feb,2,Q1 2026,North,Delhi NCR,Emerging Businesses,Skinn,Online / D2C,8,3139.56,18462.47,4616.28
+TTN-2026-0038,2026-02-05,Feb,2,Q1 2026,East,Kolkata,Jewellery,Tanishq,Brand Store,1,2605.79,58981.05,8209.39
+TTN-2026-0039,2026-02-05,Feb,2,Q1 2026,South,Hyderabad,Watches & Wearables,Fastrack,Brand Store,9,1732.87,24431.61,4494.9
+TTN-2026-0040,2026-02-05,Feb,2,Q1 2026,South,Bengaluru,Jewellery,Mia by Tanishq,Online / D2C,5,5368.97,86827.17,10572.3
+TTN-2026-0041,2026-02-06,Feb,2,Q1 2026,South,Chennai,Jewellery,CaratLane,Brand Store,4,3745.46,108062.88,13336.01
+TTN-2026-0042,2026-02-06,Feb,2,Q1 2026,North,Delhi NCR,Jewellery,Mia by Tanishq,Brand Store,1,1046.96,18781.53,3247.59
+TTN-2026-0043,2026-02-06,Feb,2,Q1 2026,West,Ahmedabad,EyeCare,Titan Eye+,Brand Store,9,4845.43,30205.8,6258.16
+TTN-2026-0044,2026-02-06,Feb,2,Q1 2026,North,Delhi NCR,Watches & Wearables,Fastrack,Brand Store,12,4503.04,28951.76,5236.93
+TTN-2026-0045,2026-02-10,Feb,2,Q1 2026,South,Hyderabad,Jewellery,Tanishq,Brand Store,1,2039.26,66855.55,9542.87
+TTN-2026-0046,2026-02-10,Feb,2,Q1 2026,North,Delhi NCR,Watches & Wearables,Fastrack,Online / D2C,5,1932.46,14485.84,2918.47
+TTN-2026-0047,2026-02-10,Feb,2,Q1 2026,North,Delhi NCR,Jewellery,Tanishq,Multi-Brand Retail,5,27084.23,361121.82,51405.09
+TTN-2026-0048,2026-02-15,Feb,2,Q1 2026,South,Hyderabad,Emerging Businesses,Taneira,Brand Store,2,3151.87,17903.27,4423.62
+TTN-2026-0049,2026-02-15,Feb,2,Q1 2026,South,Bengaluru,Jewellery,CaratLane,Brand Store,4,2378.86,96910.43,10373.17
+TTN-2026-0050,2026-02-15,Feb,2,Q1 2026,South,Bengaluru,Jewellery,Tanishq,Brand Store,1,1434.65,69474.01,9886.14
+TTN-2026-0051,2026-02-15,Feb,2,Q1 2026,West,Pune,Jewellery,Tanishq,Brand Store,3,10309.61,206211.39,32541.35
+TTN-2026-0052,2026-02-17,Feb,2,Q1 2026,West,Pune,Jewellery,Tanishq,Brand Store,4,13009.18,265993.66,37958.89
+TTN-2026-0053,2026-02-17,Feb,2,Q1 2026,West,Pune,Jewellery,Tanishq,Brand Store,4,17334.99,241914.13,35461.48
+TTN-2026-0054,2026-02-17,Feb,2,Q1 2026,South,Bengaluru,Watches & Wearables,Sonata,Brand Store,4,408.32,4721.86,819.03
+TTN-2026-0055,2026-02-17,Feb,2,Q1 2026,West,Mumbai,Watches & Wearables,Sonata,Brand Store,10,2030.68,14122.98,2445.85
+TTN-2026-0056,2026-02-17,Feb,2,Q1 2026,West,Mumbai,Watches & Wearables,Sonata,Multi-Brand Retail,13,2115.68,18786.3,3735.37
+TTN-2026-0057,2026-02-18,Feb,2,Q1 2026,West,Mumbai,Jewellery,CaratLane,Brand Store,4,3133.9,100899.49,9043.22
+TTN-2026-0058,2026-02-18,Feb,2,Q1 2026,South,Chennai,Jewellery,Tanishq,Online / D2C,3,4821.3,182695.09,27856.6
+TTN-2026-0059,2026-02-20,Feb,2,Q1 2026,South,Chennai,Jewellery,Tanishq,Brand Store,3,12432.97,176584.72,26184.89
+TTN-2026-0060,2026-02-21,Feb,2,Q1 2026,South,Bengaluru,Watches & Wearables,Sonata,Multi-Brand Retail,5,1158.18,6594.7,1170.17
+TTN-2026-0061,2026-02-21,Feb,2,Q1 2026,South,Bengaluru,Jewellery,Mia by Tanishq,Online / D2C,5,3036.4,97222.04,16091.15
+TTN-2026-0062,2026-02-22,Feb,2,Q1 2026,West,Mumbai,Watches & Wearables,Titan Watches,Multi-Brand Retail,11,7917.67,53454.1,10342.91
+TTN-2026-0063,2026-02-23,Feb,2,Q1 2026,West,Mumbai,Jewellery,Tanishq,Brand Store,1,5056.93,70881.34,8143.39
+TTN-2026-0064,2026-02-24,Feb,2,Q1 2026,South,Hyderabad,Watches & Wearables,Titan Watches,Online / D2C,9,8606.68,47316.05,10626.56
+TTN-2026-0065,2026-02-27,Feb,2,Q1 2026,South,Bengaluru,Jewellery,CaratLane,Brand Store,4,6565.13,110156.83,12902.01
+TTN-2026-0066,2026-03-01,Mar,3,Q1 2026,North,Delhi NCR,Jewellery,Tanishq,Brand Store,1,2901.81,70793.97,10132.42
+TTN-2026-0067,2026-03-03,Mar,3,Q1 2026,North,Delhi NCR,Watches & Wearables,Fastrack,Multi-Brand Retail,13,2341.97,34413.64,6649.02
+TTN-2026-0068,2026-03-03,Mar,3,Q1 2026,South,Bengaluru,Watches & Wearables,Fastrack,Online / D2C,5,1244.51,13437.35,2476.11
+TTN-2026-0069,2026-03-04,Mar,3,Q1 2026,West,Pune,Jewellery,Tanishq,Brand Store,1,1624.26,66118.92,9818.12
+TTN-2026-0070,2026-03-04,Mar,3,Q1 2026,South,Bengaluru,Watches & Wearables,Fastrack,Brand Store,17,6977.55,38564.14,7547.87
+TTN-2026-0071,2026-03-04,Mar,3,Q1 2026,South,Hyderabad,Watches & Wearables,Titan Watches,Brand Store,14,10338.36,81137.14,15558.12
+TTN-2026-0072,2026-03-05,Mar,3,Q1 2026,South,Hyderabad,Watches & Wearables,Titan Watches,Brand Store,14,5228.15,70896.15,13486.17
+TTN-2026-0073,2026-03-05,Mar,3,Q1 2026,South,Hyderabad,Jewellery,Mia by Tanishq,Brand Store,3,1845.38,61741.93,8240.52
+TTN-2026-0074,2026-03-06,Mar,3,Q1 2026,West,Mumbai,Watches & Wearables,Titan Watches,Brand Store,9,4964.76,48017.57,11278.02
+TTN-2026-0075,2026-03-08,Mar,3,Q1 2026,West,Pune,EyeCare,Titan Eye+,Multi-Brand Retail,6,1654.85,18712.33,3610.17
+TTN-2026-0076,2026-03-09,Mar,3,Q1 2026,East,Kolkata,Jewellery,CaratLane,Brand Store,5,3448.86,128532.21,16384.57
+TTN-2026-0077,2026-03-10,Mar,3,Q1 2026,West,Ahmedabad,Jewellery,Mia by Tanishq,Multi-Brand Retail,3,1122.12,47763.28,7809.05
+TTN-2026-0078,2026-03-10,Mar,3,Q1 2026,South,Hyderabad,Emerging Businesses,Skinn,Multi-Brand Retail,2,446.36,4117.47,1031.77
+TTN-2026-0079,2026-03-12,Mar,3,Q1 2026,South,Hyderabad,Jewellery,Tanishq,Brand Store,4,9475.55,244673.72,29139.28
+TTN-2026-0080,2026-03-12,Mar,3,Q1 2026,West,Pune,EyeCare,Titan Eye+,Brand Store,9,3152.04,27678.36,5082.5
+TTN-2026-0081,2026-03-12,Mar,3,Q1 2026,South,Hyderabad,Jewellery,Mia by Tanishq,Online / D2C,4,2083.76,77569.8,13502.55
+TTN-2026-0082,2026-03-15,Mar,3,Q1 2026,West,Pune,Jewellery,Tanishq,Brand Store,5,9296.0,328624.78,49057.7
+TTN-2026-0083,2026-03-16,Mar,3,Q1 2026,West,Mumbai,EyeCare,Titan Eye+,Brand Store,8,4055.45,22705.02,3439.2
+TTN-2026-0084,2026-03-17,Mar,3,Q1 2026,West,Ahmedabad,EyeCare,Titan Eye+,Brand Store,9,3595.44,27756.59,5307.11
+TTN-2026-0085,2026-03-18,Mar,3,Q1 2026,South,Bengaluru,Jewellery,Mia by Tanishq,Brand Store,3,2838.91,48999.02,7017.79
+TTN-2026-0086,2026-03-19,Mar,3,Q1 2026,South,Chennai,Jewellery,Tanishq,Online / D2C,1,3323.25,59460.77,9227.25
+TTN-2026-0087,2026-03-19,Mar,3,Q1 2026,West,Mumbai,Emerging Businesses,Skinn,Brand Store,10,2637.42,18595.58,4323.99
+TTN-2026-0088,2026-03-23,Mar,3,Q1 2026,West,Mumbai,Jewellery,Tanishq,Brand Store,2,6790.54,135987.63,16339.41
+TTN-2026-0089,2026-03-23,Mar,3,Q1 2026,North,Delhi NCR,Watches & Wearables,Fastrack,Brand Store,10,3119.24,27258.23,5028.05
+TTN-2026-0090,2026-03-24,Mar,3,Q1 2026,North,Delhi NCR,Jewellery,CaratLane,Online / D2C,1,942.92,24099.23,3550.86
+TTN-2026-0091,2026-03-25,Mar,3,Q1 2026,South,Chennai,Watches & Wearables,Titan Watches,Brand Store,14,8742.32,76904.47,16510.27
+TTN-2026-0092,2026-03-26,Mar,3,Q1 2026,West,Ahmedabad,Watches & Wearables,Fastrack,Online / D2C,10,3075.43,24809.35,5167.65
+TTN-2026-0093,2026-03-27,Mar,3,Q1 2026,North,Delhi NCR,Watches & Wearables,Fastrack,Brand Store,8,2514.18,21414.01,3991.96
+TTN-2026-0094,2026-03-28,Mar,3,Q1 2026,West,Pune,Jewellery,Tanishq,Online / D2C,4,7763.11,275302.82,38928.23
+TTN-2026-0095,2026-03-30,Mar,3,Q1 2026,South,Hyderabad,Jewellery,Tanishq,Online / D2C,3,13767.05,199483.41,26792.8
+TTN-2026-0096,2026-03-30,Mar,3,Q1 2026,North,Delhi NCR,Jewellery,Mia by Tanishq,Brand Store,3,2283.61,56139.16,7243.34
+TTN-2026-0097,2026-03-31,Mar,3,Q1 2026,South,Bengaluru,Jewellery,Tanishq,Brand Store,5,15664.77,296191.74,35592.24
+TTN-2026-0098,2026-04-01,Apr,4,Q2 2026,West,Pune,Jewellery,CaratLane,Brand Store,4,4695.31,89643.99,10018.64
+TTN-2026-0099,2026-04-03,Apr,4,Q2 2026,East,Kolkata,Jewellery,Tanishq,Online / D2C,3,4874.8,185374.22,25640.59
+TTN-2026-0100,2026-04-04,Apr,4,Q2 2026,South,Bengaluru,Jewellery,Tanishq,Brand Store,4,17555.2,256743.71,33091.71
+TTN-2026-0101,2026-04-05,Apr,4,Q2 2026,South,Bengaluru,Jewellery,Tanishq,Multi-Brand Retail,4,14652.25,274736.08,32117.23
+TTN-2026-0102,2026-04-05,Apr,4,Q2 2026,North,Delhi NCR,Watches & Wearables,Titan Watches,Brand Store,6,3324.07,35793.6,7857.88
+TTN-2026-0103,2026-04-06,Apr,4,Q2 2026,West,Pune,Watches & Wearables,Fastrack,Multi-Brand Retail,9,2152.79,27444.18,4701.51
+TTN-2026-0104,2026-04-06,Apr,4,Q2 2026,South,Bengaluru,Emerging Businesses,Skinn,Multi-Brand Retail,9,3085.49,20396.64,4783.29
+TTN-2026-0105,2026-04-07,Apr,4,Q2 2026,South,Chennai,Watches & Wearables,Titan Watches,Multi-Brand Retail,11,6141.86,52387.09,11301.15
+TTN-2026-0106,2026-04-09,Apr,4,Q2 2026,West,Pune,Emerging Businesses,Taneira,Brand Store,9,10641.84,80625.67,18503.36
+TTN-2026-0107,2026-04-10,Apr,4,Q2 2026,South,Hyderabad,Emerging Businesses,Taneira,Brand Store,8,10662.3,65746.03,14293.9
+TTN-2026-0108,2026-04-10,Apr,4,Q2 2026,South,Hyderabad,EyeCare,Titan Eye+,Brand Store,8,3462.92,21249.61,4041.87
+TTN-2026-0109,2026-04-10,Apr,4,Q2 2026,South,Bengaluru,Watches & Wearables,Fastrack,Multi-Brand Retail,8,2676.46,19090.38,3753.23
+TTN-2026-0110,2026-04-10,Apr,4,Q2 2026,West,Mumbai,Jewellery,Mia by Tanishq,Online / D2C,5,4764.52,79787.91,10642.38
+TTN-2026-0111,2026-04-10,Apr,4,Q2 2026,South,Hyderabad,Watches & Wearables,Sonata,Brand Store,9,1685.4,12206.63,2148.09
+TTN-2026-0112,2026-04-10,Apr,4,Q2 2026,South,Bengaluru,Jewellery,Tanishq,Online / D2C,5,10855.87,356763.49,45899.87
+TTN-2026-0113,2026-04-11,Apr,4,Q2 2026,South,Bengaluru,Jewellery,Tanishq,Online / D2C,4,7774.75,264812.45,39586.7
+TTN-2026-0114,2026-04-12,Apr,4,Q2 2026,South,Bengaluru,Jewellery,Tanishq,Brand Store,1,4066.56,72124.0,10152.85
+TTN-2026-0115,2026-04-12,Apr,4,Q2 2026,West,Pune,Watches & Wearables,Fastrack,Multi-Brand Retail,2,920.81,5044.94,993.06
+TTN-2026-0116,2026-04-14,Apr,4,Q2 2026,East,Kolkata,Watches & Wearables,Fastrack,Multi-Brand Retail,8,2363.6,21825.54,4130.52
+TTN-2026-0117,2026-04-14,Apr,4,Q2 2026,South,Chennai,EyeCare,Titan Eye+,Brand Store,3,1503.38,8835.18,1478.46
+TTN-2026-0118,2026-04-15,Apr,4,Q2 2026,South,Chennai,Jewellery,Tanishq,Brand Store,4,16608.2,277092.55,34641.93
+TTN-2026-0119,2026-04-15,Apr,4,Q2 2026,North,Delhi NCR,Jewellery,CaratLane,Online / D2C,1,1449.6,28202.77,4010.38
+TTN-2026-0120,2026-04-16,Apr,4,Q2 2026,West,Mumbai,Emerging Businesses,Taneira,Brand Store,9,11409.3,71357.51,15245.52
+TTN-2026-0121,2026-04-17,Apr,4,Q2 2026,South,Bengaluru,Jewellery,CaratLane,Multi-Brand Retail,4,2789.56,113548.78,12641.56
+TTN-2026-0122,2026-04-17,Apr,4,Q2 2026,West,Mumbai,Jewellery,Tanishq,Brand Store,2,4284.37,141036.34,16464.29
+TTN-2026-0123,2026-04-19,Apr,4,Q2 2026,South,Bengaluru,Watches & Wearables,Fastrack,Online / D2C,7,1080.61,16838.33,3112.45
+TTN-2026-0124,2026-04-20,Apr,4,Q2 2026,East,Kolkata,EyeCare,Titan Eye+,Brand Store,9,4291.5,27592.78,4620.6
+TTN-2026-0125,2026-04-20,Apr,4,Q2 2026,South,Bengaluru,EyeCare,Titan Eye+,Brand Store,10,3569.56,34181.74,5188.04
+TTN-2026-0126,2026-04-20,Apr,4,Q2 2026,North,Delhi NCR,Jewellery,Tanishq,Brand Store,1,4377.73,73226.04,9517.13
+TTN-2026-0127,2026-04-21,Apr,4,Q2 2026,North,Delhi NCR,Jewellery,Tanishq,Brand Store,5,25330.41,343680.13,43582.48
+TTN-2026-0128,2026-04-21,Apr,4,Q2 2026,West,Ahmedabad,Jewellery,Tanishq,Brand Store,1,1777.16,75952.68,10824.64
+TTN-2026-0129,2026-04-21,Apr,4,Q2 2026,South,Bengaluru,Jewellery,Tanishq,Multi-Brand Retail,1,2162.43,69858.72,7198.98
+TTN-2026-0130,2026-04-23,Apr,4,Q2 2026,West,Pune,Emerging Businesses,Skinn,Online / D2C,6,1288.55,13970.6,3567.65
+TTN-2026-0131,2026-04-23,Apr,4,Q2 2026,North,Delhi NCR,Emerging Businesses,Skinn,Brand Store,4,734.45,9142.84,2230.65
+TTN-2026-0132,2026-04-23,Apr,4,Q2 2026,North,Delhi NCR,Jewellery,Tanishq,Brand Store,4,5753.62,261965.82,37113.17
+TTN-2026-0133,2026-04-24,Apr,4,Q2 2026,South,Chennai,Watches & Wearables,Fastrack,Brand Store,10,3683.15,21890.3,4598.44
+TTN-2026-0134,2026-04-24,Apr,4,Q2 2026,West,Mumbai,EyeCare,Titan Eye+,Brand Store,11,6742.52,36086.36,6357.47
+TTN-2026-0135,2026-04-25,Apr,4,Q2 2026,North,Delhi NCR,EyeCare,Titan Eye+,Online / D2C,3,1492.82,8894.32,1542.29
+TTN-2026-0136,2026-04-26,Apr,4,Q2 2026,South,Hyderabad,Jewellery,CaratLane,Brand Store,1,634.06,28994.07,3373.16
+TTN-2026-0137,2026-04-26,Apr,4,Q2 2026,West,Ahmedabad,Jewellery,CaratLane,Brand Store,1,1245.9,21926.74,2689.73
+TTN-2026-0138,2026-04-27,Apr,4,Q2 2026,West,Mumbai,Watches & Wearables,Fastrack,Multi-Brand Retail,13,5105.31,30203.81,6517.02
+TTN-2026-0139,2026-04-27,Apr,4,Q2 2026,West,Pune,Jewellery,Mia by Tanishq,Online / D2C,3,1917.09,53832.06,7463.81
+TTN-2026-0140,2026-04-27,Apr,4,Q2 2026,West,Pune,Jewellery,Tanishq,Brand Store,2,4740.07,131335.23,19002.34
+TTN-2026-0141,2026-05-03,May,5,Q2 2026,West,Mumbai,Watches & Wearables,Fastrack,Multi-Brand Retail,6,1450.51,15668.62,3335.82
+TTN-2026-0142,2026-05-04,May,5,Q2 2026,South,Chennai,EyeCare,Titan Eye+,Brand Store,4,2069.98,10953.62,2183.12
+TTN-2026-0143,2026-05-04,May,5,Q2 2026,South,Bengaluru,Watches & Wearables,Titan Watches,Online / D2C,11,6351.92,64501.55,13366.91
+TTN-2026-0144,2026-05-05,May,5,Q2 2026,South,Hyderabad,Watches & Wearables,Sonata,Online / D2C,15,2248.99,18584.28,3107.64
+TTN-2026-0145,2026-05-05,May,5,Q2 2026,West,Mumbai,Emerging Businesses,Skinn,Brand Store,8,1933.34,17535.74,4444.16
+TTN-2026-0146,2026-05-05,May,5,Q2 2026,West,Ahmedabad,Watches & Wearables,Titan Watches,Multi-Brand Retail,13,4447.02,63318.33,13884.32
+TTN-2026-0147,2026-05-06,May,5,Q2 2026,West,Mumbai,Emerging Businesses,Skinn,Brand Store,11,3169.6,24080.45,6077.6
+TTN-2026-0148,2026-05-06,May,5,Q2 2026,West,Mumbai,Emerging Businesses,Taneira,Brand Store,3,2115.11,27139.69,5859.94
+TTN-2026-0149,2026-05-09,May,5,Q2 2026,North,Delhi NCR,Jewellery,Tanishq,Online / D2C,1,3149.68,58224.2,7447.63
+TTN-2026-0150,2026-05-09,May,5,Q2 2026,East,Kolkata,Watches & Wearables,Titan Watches,Online / D2C,13,7602.09,78868.84,17783.96
+TTN-2026-0151,2026-05-10,May,5,Q2 2026,South,Chennai,Jewellery,Tanishq,Brand Store,3,9348.35,207507.62,25328.12
+TTN-2026-0152,2026-05-10,May,5,Q2 2026,West,Mumbai,Jewellery,Tanishq,Brand Store,5,21436.86,304350.0,47453.38
+TTN-2026-0153,2026-05-10,May,5,Q2 2026,North,Delhi NCR,Jewellery,CaratLane,Brand Store,5,8926.39,122091.36,15615.39
+TTN-2026-0154,2026-05-12,May,5,Q2 2026,West,Pune,Watches & Wearables,Titan Watches,Brand Store,17,13466.04,81425.04,16456.36
+TTN-2026-0155,2026-05-13,May,5,Q2 2026,West,Pune,Jewellery,Tanishq,Brand Store,5,17217.29,306713.79,38982.46
+TTN-2026-0156,2026-05-13,May,5,Q2 2026,West,Ahmedabad,Watches & Wearables,Fastrack,Online / D2C,16,6378.91,36770.79,8197.42
+TTN-2026-0157,2026-05-14,May,5,Q2 2026,South,Hyderabad,EyeCare,Titan Eye+,Online / D2C,13,6853.59,38915.59,7120.78
+TTN-2026-0158,2026-05-14,May,5,Q2 2026,North,Delhi NCR,Emerging Businesses,Taneira,Brand Store,8,9413.65,70362.58,14947.86
+TTN-2026-0159,2026-05-15,May,5,Q2 2026,West,Pune,Emerging Businesses,Taneira,Brand Store,7,11252.73,64956.12,14029.69
+TTN-2026-0160,2026-05-15,May,5,Q2 2026,West,Mumbai,Jewellery,CaratLane,Online / D2C,5,3245.34,122633.92,15912.6
+TTN-2026-0161,2026-05-16,May,5,Q2 2026,West,Mumbai,Watches & Wearables,Fastrack,Online / D2C,5,1965.57,14278.44,2520.13
+TTN-2026-0162,2026-05-16,May,5,Q2 2026,North,Delhi NCR,Jewellery,Tanishq,Online / D2C,5,14795.39,333532.94,45732.2
+TTN-2026-0163,2026-05-16,May,5,Q2 2026,West,Mumbai,Jewellery,CaratLane,Online / D2C,4,4843.48,88330.21,9756.72
+TTN-2026-0164,2026-05-17,May,5,Q2 2026,South,Hyderabad,Jewellery,CaratLane,Online / D2C,4,5702.31,96873.15,13030.16
+TTN-2026-0165,2026-05-17,May,5,Q2 2026,West,Mumbai,Jewellery,Tanishq,Multi-Brand Retail,1,3929.81,69158.46,9414.72
+TTN-2026-0166,2026-05-17,May,5,Q2 2026,South,Bengaluru,Jewellery,Mia by Tanishq,Online / D2C,5,3576.13,84011.82,10733.34
+TTN-2026-0167,2026-05-18,May,5,Q2 2026,West,Mumbai,Jewellery,CaratLane,Online / D2C,4,3900.54,99795.84,11848.36
+TTN-2026-0168,2026-05-19,May,5,Q2 2026,West,Ahmedabad,Jewellery,Tanishq,Brand Store,1,4063.64,71022.71,7927.32
+TTN-2026-0169,2026-05-20,May,5,Q2 2026,South,Chennai,Jewellery,Tanishq,Online / D2C,4,16678.54,257089.06,30911.18
+TTN-2026-0170,2026-05-20,May,5,Q2 2026,South,Bengaluru,Jewellery,Tanishq,Brand Store,5,13846.96,289643.29,39589.29
+TTN-2026-0171,2026-05-21,May,5,Q2 2026,West,Ahmedabad,Emerging Businesses,Skinn,Online / D2C,8,1511.65,16724.57,4260.15
+TTN-2026-0172,2026-05-22,May,5,Q2 2026,South,Chennai,Jewellery,Mia by Tanishq,Brand Store,5,3607.51,89552.76,13225.64
+TTN-2026-0173,2026-05-23,May,5,Q2 2026,North,Delhi NCR,Jewellery,Tanishq,Brand Store,3,12815.75,209804.27,23111.39
+TTN-2026-0174,2026-05-23,May,5,Q2 2026,South,Hyderabad,EyeCare,Titan Eye+,Brand Store,7,1570.45,23520.31,4503.31
+TTN-2026-0175,2026-05-23,May,5,Q2 2026,South,Bengaluru,Emerging Businesses,Skinn,Multi-Brand Retail,8,2090.87,15924.02,3812.02
+TTN-2026-0176,2026-05-23,May,5,Q2 2026,South,Chennai,EyeCare,Titan Eye+,Multi-Brand Retail,4,2139.98,12215.82,2250.07
+TTN-2026-0177,2026-05-23,May,5,Q2 2026,South,Bengaluru,Jewellery,Tanishq,Brand Store,3,10588.96,214688.43,29676.65
+TTN-2026-0178,2026-05-25,May,5,Q2 2026,West,Ahmedabad,Jewellery,Mia by Tanishq,Brand Store,2,1689.52,38901.42,4783.61
+TTN-2026-0179,2026-05-25,May,5,Q2 2026,South,Chennai,Jewellery,Tanishq,Online / D2C,4,15685.82,286171.75,31517.77
+TTN-2026-0180,2026-05-25,May,5,Q2 2026,West,Mumbai,Watches & Wearables,Fastrack,Brand Store,16,5069.94,47294.33,9450.31
+TTN-2026-0181,2026-05-25,May,5,Q2 2026,South,Chennai,Jewellery,Tanishq,Brand Store,5,16652.41,324650.5,54035.85
+TTN-2026-0182,2026-05-25,May,5,Q2 2026,West,Pune,Watches & Wearables,Titan Watches,Brand Store,9,5171.53,44645.2,9861.77
+TTN-2026-0183,2026-05-25,May,5,Q2 2026,South,Bengaluru,Emerging Businesses,Skinn,Online / D2C,10,1669.48,23210.94,5389.52
+TTN-2026-0184,2026-05-25,May,5,Q2 2026,East,Kolkata,Jewellery,Tanishq,Online / D2C,1,2092.48,60550.85,7968.93
+TTN-2026-0185,2026-05-26,May,5,Q2 2026,South,Bengaluru,Jewellery,Tanishq,Brand Store,3,5665.42,215344.7,26694.61
+TTN-2026-0186,2026-05-28,May,5,Q2 2026,South,Hyderabad,Watches & Wearables,Titan Watches,Brand Store,13,8621.83,69163.65,13572.8
+TTN-2026-0187,2026-05-29,May,5,Q2 2026,West,Ahmedabad,Jewellery,Tanishq,Brand Store,3,6809.06,181282.29,21609.81
+TTN-2026-0188,2026-05-29,May,5,Q2 2026,East,Kolkata,Watches & Wearables,Fastrack,Online / D2C,10,1853.63,27351.17,4773.83
+TTN-2026-0189,2026-05-29,May,5,Q2 2026,South,Hyderabad,Jewellery,Tanishq,Brand Store,1,4618.03,71692.61,11889.44
+TTN-2026-0190,2026-05-30,May,5,Q2 2026,North,Delhi NCR,Jewellery,Mia by Tanishq,Brand Store,1,878.2,19661.02,2685.24
+TTN-2026-0191,2026-05-30,May,5,Q2 2026,North,Delhi NCR,Jewellery,Tanishq,Brand Store,3,5078.65,174729.3,22271.28
+TTN-2026-0192,2026-05-31,May,5,Q2 2026,West,Mumbai,Watches & Wearables,Fastrack,Online / D2C,2,708.03,5351.4,1027.3
+TTN-2026-0193,2026-05-31,May,5,Q2 2026,West,Mumbai,Emerging Businesses,Skinn,Multi-Brand Retail,2,329.53,5128.14,1245.18
+TTN-2026-0194,2026-06-01,Jun,6,Q2 2026,South,Hyderabad,Watches & Wearables,Titan Watches,Brand Store,13,10182.95,70227.67,13132.86
+TTN-2026-0195,2026-06-03,Jun,6,Q2 2026,North,Delhi NCR,Emerging Businesses,Skinn,Online / D2C,6,1855.27,11145.79,2562.61
+TTN-2026-0196,2026-06-03,Jun,6,Q2 2026,South,Hyderabad,Watches & Wearables,Sonata,Multi-Brand Retail,12,2096.84,15225.54,2460.43
+TTN-2026-0197,2026-06-05,Jun,6,Q2 2026,South,Bengaluru,Jewellery,Mia by Tanishq,Brand Store,3,2258.09,59046.55,7532.73
+TTN-2026-0198,2026-06-06,Jun,6,Q2 2026,South,Bengaluru,EyeCare,Titan Eye+,Brand Store,8,2355.38,23901.77,4399.44
+TTN-2026-0199,2026-06-06,Jun,6,Q2 2026,West,Ahmedabad,Jewellery,CaratLane,Brand Store,2,3975.7,53402.1,5844.16
+TTN-2026-0200,2026-06-07,Jun,6,Q2 2026,North,Delhi NCR,Jewellery,Tanishq,Online / D2C,2,3846.67,138485.31,14826.38
+TTN-2026-0201,2026-06-07,Jun,6,Q2 2026,South,Bengaluru,Emerging Businesses,Skinn,Online / D2C,11,3161.93,21870.92,5265.19
+TTN-2026-0202,2026-06-07,Jun,6,Q2 2026,West,Pune,Jewellery,Mia by Tanishq,Online / D2C,5,5392.46,78956.63,9987.83
+TTN-2026-0203,2026-06-08,Jun,6,Q2 2026,North,Delhi NCR,Jewellery,CaratLane,Online / D2C,5,3279.29,124515.79,10298.96
+TTN-2026-0204,2026-06-08,Jun,6,Q2 2026,West,Mumbai,Jewellery,CaratLane,Brand Store,1,1318.78,25715.23,2831.42
+TTN-2026-0205,2026-06-08,Jun,6,Q2 2026,West,Ahmedabad,Jewellery,CaratLane,Online / D2C,5,3036.89,116883.94,12903.31
+TTN-2026-0206,2026-06-09,Jun,6,Q2 2026,West,Mumbai,EyeCare,Titan Eye+,Brand Store,11,4932.65,33532.64,6851.82
+TTN-2026-0207,2026-06-09,Jun,6,Q2 2026,East,Kolkata,Jewellery,Mia by Tanishq,Brand Store,1,1086.62,17345.28,2513.7
+TTN-2026-0208,2026-06-10,Jun,6,Q2 2026,West,Ahmedabad,Watches & Wearables,Fastrack,Multi-Brand Retail,12,4275.65,31893.8,5284.91
+TTN-2026-0209,2026-06-10,Jun,6,Q2 2026,West,Ahmedabad,EyeCare,Titan Eye+,Brand Store,2,1128.59,5931.05,1268.56
+TTN-2026-0210,2026-06-13,Jun,6,Q2 2026,North,Delhi NCR,Jewellery,Tanishq,Brand Store,1,2051.58,58096.08,6928.9
+TTN-2026-0211,2026-06-13,Jun,6,Q2 2026,West,Mumbai,Jewellery,Tanishq,Brand Store,2,9478.96,127061.28,15937.59
+TTN-2026-0212,2026-06-13,Jun,6,Q2 2026,West,Mumbai,Watches & Wearables,Titan Watches,Online / D2C,11,4322.5,53332.31,11823.98
+TTN-2026-0213,2026-06-13,Jun,6,Q2 2026,North,Delhi NCR,Watches & Wearables,Fastrack,Brand Store,6,1261.42,14890.15,2555.64
+TTN-2026-0214,2026-06-18,Jun,6,Q2 2026,West,Mumbai,Watches & Wearables,Titan Watches,Brand Store,9,6642.13,44075.04,9112.67
+TTN-2026-0215,2026-06-18,Jun,6,Q2 2026,West,Mumbai,Jewellery,Mia by Tanishq,Online / D2C,5,2462.47,99634.67,13701.02
+TTN-2026-0216,2026-06-18,Jun,6,Q2 2026,South,Chennai,Watches & Wearables,Fastrack,Brand Store,11,4953.47,28168.77,5789.26
+TTN-2026-0217,2026-06-19,Jun,6,Q2 2026,West,Mumbai,Watches & Wearables,Titan Watches,Brand Store,13,10871.87,75054.1,17227.56
+TTN-2026-0218,2026-06-19,Jun,6,Q2 2026,West,Ahmedabad,Watches & Wearables,Titan Watches,Brand Store,7,4591.55,40047.16,7784.33
+TTN-2026-0219,2026-06-19,Jun,6,Q2 2026,North,Delhi NCR,Watches & Wearables,Sonata,Online / D2C,12,1507.39,14878.85,2857.28
+TTN-2026-0220,2026-06-20,Jun,6,Q2 2026,West,Mumbai,Jewellery,CaratLane,Brand Store,1,877.78,25758.5,3240.11
+TTN-2026-0221,2026-06-20,Jun,6,Q2 2026,West,Ahmedabad,Watches & Wearables,Titan Watches,Brand Store,13,6681.52,60987.67,11090.64
+TTN-2026-0222,2026-06-20,Jun,6,Q2 2026,West,Ahmedabad,EyeCare,Titan Eye+,Brand Store,3,1687.04,9917.91,1939.16
+TTN-2026-0223,2026-06-21,Jun,6,Q2 2026,South,Hyderabad,Emerging Businesses,Skinn,Online / D2C,6,1783.82,11040.15,2639.43
+TTN-2026-0224,2026-06-22,Jun,6,Q2 2026,North,Delhi NCR,Jewellery,Mia by Tanishq,Online / D2C,4,3953.0,78894.3,10388.74
+TTN-2026-0225,2026-06-24,Jun,6,Q2 2026,South,Hyderabad,Jewellery,Tanishq,Brand Store,4,15416.3,265528.04,37999.28
+TTN-2026-0226,2026-06-24,Jun,6,Q2 2026,West,Mumbai,Jewellery,Tanishq,Brand Store,3,9487.87,221972.42,28650.71
+TTN-2026-0227,2026-06-25,Jun,6,Q2 2026,West,Mumbai,EyeCare,Titan Eye+,Brand Store,4,1125.65,11856.76,2194.32
+TTN-2026-0228,2026-06-26,Jun,6,Q2 2026,West,Mumbai,Jewellery,Tanishq,Brand Store,2,9192.4,134606.52,19333.27
+TTN-2026-0229,2026-06-28,Jun,6,Q2 2026,North,Delhi NCR,Watches & Wearables,Fastrack,Online / D2C,6,1051.5,16021.48,2820.04
+TTN-2026-0230,2026-06-29,Jun,6,Q2 2026,West,Pune,Jewellery,Tanishq,Brand Store,4,13466.62,254592.96,34047.59
+TTN-2026-0231,2026-06-29,Jun,6,Q2 2026,South,Hyderabad,Emerging Businesses,Taneira,Brand Store,6,5624.05,45987.77,8910.94
+TTN-2026-0232,2026-06-30,Jun,6,Q2 2026,North,Delhi NCR,Jewellery,Tanishq,Brand Store,3,14141.59,189718.04,27269.4
+TTN-2026-0233,2026-06-30,Jun,6,Q2 2026,South,Hyderabad,Watches & Wearables,Sonata,Brand Store,17,1708.65,22552.02,3863.42
+TTN-2026-0234,2026-07-01,Jul,7,Q3 2026,North,Delhi NCR,Watches & Wearables,Fastrack,Brand Store,4,922.32,9850.37,1974.26
+TTN-2026-0235,2026-07-01,Jul,7,Q3 2026,East,Kolkata,Jewellery,Tanishq,Brand Store,2,6332.56,115190.85,17232.22
+TTN-2026-0236,2026-07-01,Jul,7,Q3 2026,West,Pune,Watches & Wearables,Fastrack,Multi-Brand Retail,2,578.66,6086.83,1246.45
+TTN-2026-0237,2026-07-03,Jul,7,Q3 2026,South,Bengaluru,Jewellery,Tanishq,Online / D2C,1,3123.39,71529.96,11210.2
+TTN-2026-0238,2026-07-03,Jul,7,Q3 2026,West,Mumbai,Jewellery,Tanishq,Brand Store,2,10003.6,146311.25,20276.84
+TTN-2026-0239,2026-07-04,Jul,7,Q3 2026,South,Chennai,Jewellery,Tanishq,Brand Store,3,7553.48,184310.89,27465.56
+TTN-2026-0240,2026-07-05,Jul,7,Q3 2026,North,Delhi NCR,Jewellery,Mia by Tanishq,Brand Store,5,5025.26,88618.86,12360.37
+TTN-2026-0241,2026-07-06,Jul,7,Q3 2026,East,Kolkata,Jewellery,Tanishq,Brand Store,5,13893.3,308073.79,41531.43
+TTN-2026-0242,2026-07-06,Jul,7,Q3 2026,West,Pune,Jewellery,Tanishq,Brand Store,2,3829.4,125352.67,13737.7
+TTN-2026-0243,2026-07-08,Jul,7,Q3 2026,West,Mumbai,Watches & Wearables,Sonata,Brand Store,6,885.37,6965.76,1355.66
+TTN-2026-0244,2026-07-08,Jul,7,Q3 2026,South,Bengaluru,Jewellery,Tanishq,Brand Store,1,5135.01,68591.66,9259.26
+TTN-2026-0245,2026-07-08,Jul,7,Q3 2026,West,Pune,Jewellery,CaratLane,Brand Store,4,3533.97,95672.06,9450.35
+TTN-2026-0246,2026-07-12,Jul,7,Q3 2026,West,Mumbai,Jewellery,Tanishq,Multi-Brand Retail,1,3009.8,73862.43,9173.67
+TTN-2026-0247,2026-07-13,Jul,7,Q3 2026,West,Mumbai,Watches & Wearables,Titan Watches,Brand Store,7,6169.05,37949.8,8704.69
+TTN-2026-0248,2026-07-13,Jul,7,Q3 2026,West,Ahmedabad,Jewellery,Tanishq,Online / D2C,2,7534.2,131292.87,16349.91
+TTN-2026-0249,2026-07-14,Jul,7,Q3 2026,West,Pune,EyeCare,Titan Eye+,Brand Store,7,3301.88,19053.84,3386.37
+TTN-2026-0250,2026-07-14,Jul,7,Q3 2026,South,Bengaluru,Watches & Wearables,Sonata,Brand Store,13,1993.17,16557.57,2582.21
+TTN-2026-0251,2026-07-16,Jul,7,Q3 2026,South,Bengaluru,Watches & Wearables,Titan Watches,Brand Store,9,7054.08,40119.84,8210.9
+TTN-2026-0252,2026-07-16,Jul,7,Q3 2026,North,Delhi NCR,Jewellery,Tanishq,Online / D2C,4,21164.2,281896.53,35852.07
+TTN-2026-0253,2026-07-17,Jul,7,Q3 2026,North,Delhi NCR,Jewellery,CaratLane,Multi-Brand Retail,1,1341.33,23680.76,2945.99
+TTN-2026-0254,2026-07-17,Jul,7,Q3 2026,North,Delhi NCR,Watches & Wearables,Titan Watches,Multi-Brand Retail,3,1693.16,14489.06,3341.73
+TTN-2026-0255,2026-07-18,Jul,7,Q3 2026,South,Bengaluru,Watches & Wearables,Fastrack,Online / D2C,6,2616.22,16959.85,3294.46
+TTN-2026-0256,2026-07-18,Jul,7,Q3 2026,East,Kolkata,EyeCare,Titan Eye+,Brand Store,2,1070.36,6043.94,982.64
+TTN-2026-0257,2026-07-19,Jul,7,Q3 2026,North,Delhi NCR,Jewellery,CaratLane,Brand Store,5,7950.95,129221.21,11556.25
+TTN-2026-0258,2026-07-22,Jul,7,Q3 2026,South,Chennai,Jewellery,Tanishq,Brand Store,1,3607.75,66423.63,10611.76
+TTN-2026-0259,2026-07-25,Jul,7,Q3 2026,West,Mumbai,Watches & Wearables,Fastrack,Online / D2C,5,1830.41,13635.55,2504.44
+TTN-2026-0260,2026-07-26,Jul,7,Q3 2026,West,Mumbai,Watches & Wearables,Sonata,Online / D2C,16,4152.96,21949.83,3751.52
+TTN-2026-0261,2026-07-26,Jul,7,Q3 2026,West,Pune,EyeCare,Titan Eye+,Brand Store,11,3783.55,37599.48,7260.15
+TTN-2026-0262,2026-07-28,Jul,7,Q3 2026,South,Chennai,Watches & Wearables,Titan Watches,Online / D2C,13,11000.12,70982.04,14180.54
+TTN-2026-0263,2026-07-29,Jul,7,Q3 2026,West,Ahmedabad,Watches & Wearables,Titan Watches,Brand Store,8,6452.79,37992.39,7464.71
+TTN-2026-0264,2026-07-29,Jul,7,Q3 2026,West,Mumbai,Watches & Wearables,Titan Watches,Brand Store,4,2276.06,23440.68,4580.96
+TTN-2026-0265,2026-07-30,Jul,7,Q3 2026,South,Bengaluru,Watches & Wearables,Titan Watches,Multi-Brand Retail,12,8870.99,71041.83,13065.26
+TTN-2026-0266,2026-07-30,Jul,7,Q3 2026,South,Chennai,Watches & Wearables,Sonata,Online / D2C,6,933.2,8524.73,1453.64
+TTN-2026-0267,2026-07-31,Jul,7,Q3 2026,South,Bengaluru,Watches & Wearables,Sonata,Brand Store,13,2340.36,18521.36,3690.47
+TTN-2026-0268,2026-07-31,Jul,7,Q3 2026,South,Bengaluru,Jewellery,Tanishq,Brand Store,3,4614.3,209090.45,27263.97
+TTN-2026-0269,2026-08-01,Aug,8,Q3 2026,South,Bengaluru,Jewellery,CaratLane,Online / D2C,4,7909.44,86547.23,8416.95
+TTN-2026-0270,2026-08-02,Aug,8,Q3 2026,North,Delhi NCR,Jewellery,Mia by Tanishq,Multi-Brand Retail,4,4557.73,77649.36,11384.54
+TTN-2026-0271,2026-08-02,Aug,8,Q3 2026,South,Bengaluru,Jewellery,Tanishq,Brand Store,2,11960.18,144403.06,14708.26
+TTN-2026-0272,2026-08-03,Aug,8,Q3 2026,West,Pune,Watches & Wearables,Sonata,Online / D2C,5,862.77,7339.76,1323.66
+TTN-2026-0273,2026-08-03,Aug,8,Q3 2026,West,Mumbai,Jewellery,CaratLane,Online / D2C,4,9046.72,96558.2,11886.14
+TTN-2026-0274,2026-08-05,Aug,8,Q3 2026,South,Bengaluru,Jewellery,Tanishq,Brand Store,4,16176.17,227019.85,35489.13
+TTN-2026-0275,2026-08-05,Aug,8,Q3 2026,South,Hyderabad,Jewellery,Tanishq,Brand Store,4,17988.29,241691.59,30712.58
+TTN-2026-0276,2026-08-06,Aug,8,Q3 2026,South,Hyderabad,Jewellery,Tanishq,Brand Store,3,12311.58,171475.1,28279.7
+TTN-2026-0277,2026-08-07,Aug,8,Q3 2026,West,Pune,Jewellery,Tanishq,Brand Store,1,3626.29,58268.92,7231.3
+TTN-2026-0278,2026-08-07,Aug,8,Q3 2026,West,Mumbai,Jewellery,Tanishq,Brand Store,5,30888.97,320786.26,44549.53
+TTN-2026-0279,2026-08-08,Aug,8,Q3 2026,South,Bengaluru,Jewellery,CaratLane,Brand Store,5,7055.77,123517.44,15695.53
+TTN-2026-0280,2026-08-08,Aug,8,Q3 2026,North,Delhi NCR,Jewellery,Tanishq,Brand Store,1,6203.93,66168.04,7495.47
+TTN-2026-0281,2026-08-09,Aug,8,Q3 2026,North,Delhi NCR,Jewellery,Mia by Tanishq,Brand Store,2,1583.37,35223.62,4320.85
+TTN-2026-0282,2026-08-10,Aug,8,Q3 2026,West,Pune,Watches & Wearables,Titan Watches,Online / D2C,6,5187.84,27358.86,5340.23
+TTN-2026-0283,2026-08-11,Aug,8,Q3 2026,South,Bengaluru,Watches & Wearables,Titan Watches,Brand Store,13,9792.2,68993.04,14796.71
+TTN-2026-0284,2026-08-11,Aug,8,Q3 2026,West,Mumbai,Jewellery,Tanishq,Brand Store,4,12121.28,263437.21,34497.29
+TTN-2026-0285,2026-08-14,Aug,8,Q3 2026,East,Kolkata,Jewellery,Tanishq,Brand Store,4,21221.04,221935.67,35891.17
+TTN-2026-0286,2026-08-16,Aug,8,Q3 2026,South,Hyderabad,Watches & Wearables,Fastrack,Brand Store,15,8603.92,40871.38,7267.87
+TTN-2026-0287,2026-08-17,Aug,8,Q3 2026,South,Bengaluru,Jewellery,Tanishq,Brand Store,1,4445.83,61093.13,8486.86
+TTN-2026-0288,2026-08-19,Aug,8,Q3 2026,North,Delhi NCR,Jewellery,Tanishq,Online / D2C,5,27191.37,332979.47,46383.58
+TTN-2026-0289,2026-08-20,Aug,8,Q3 2026,South,Bengaluru,Emerging Businesses,Skinn,Multi-Brand Retail,2,636.52,3950.32,1013.71
+TTN-2026-0290,2026-08-21,Aug,8,Q3 2026,West,Mumbai,Watches & Wearables,Titan Watches,Brand Store,9,5590.66,46781.72,10360.31
+TTN-2026-0291,2026-08-21,Aug,8,Q3 2026,South,Hyderabad,Jewellery,Tanishq,Multi-Brand Retail,5,12547.63,299918.37,45123.06
+TTN-2026-0292,2026-08-21,Aug,8,Q3 2026,West,Pune,Jewellery,Mia by Tanishq,Online / D2C,4,3072.84,72311.72,10519.47
+TTN-2026-0293,2026-08-21,Aug,8,Q3 2026,West,Ahmedabad,Jewellery,Tanishq,Brand Store,1,6410.16,69468.21,10003.36
+TTN-2026-0294,2026-08-22,Aug,8,Q3 2026,South,Bengaluru,EyeCare,Titan Eye+,Brand Store,10,3232.52,29771.85,5823.38
+TTN-2026-0295,2026-08-23,Aug,8,Q3 2026,South,Bengaluru,Watches & Wearables,Fastrack,Online / D2C,11,4887.97,23381.19,4159.18
+TTN-2026-0296,2026-08-23,Aug,8,Q3 2026,North,Delhi NCR,Jewellery,CaratLane,Online / D2C,4,8055.74,102497.23,12114.89
+TTN-2026-0297,2026-08-23,Aug,8,Q3 2026,East,Kolkata,Watches & Wearables,Titan Watches,Brand Store,17,15200.38,73044.78,15296.87
+TTN-2026-0298,2026-08-24,Aug,8,Q3 2026,South,Hyderabad,Jewellery,CaratLane,Online / D2C,5,7856.21,111212.15,13571.26
+TTN-2026-0299,2026-08-25,Aug,8,Q3 2026,East,Kolkata,EyeCare,Titan Eye+,Online / D2C,4,1233.13,12473.65,2414.69
+TTN-2026-0300,2026-08-26,Aug,8,Q3 2026,South,Bengaluru,Jewellery,Tanishq,Brand Store,4,19289.96,233117.85,28436.65
+TTN-2026-0301,2026-08-26,Aug,8,Q3 2026,South,Hyderabad,Jewellery,CaratLane,Online / D2C,3,4519.36,79378.98,9178.13
+TTN-2026-0302,2026-08-26,Aug,8,Q3 2026,East,Kolkata,Jewellery,Tanishq,Online / D2C,5,25945.11,276181.89,40173.63
+TTN-2026-0303,2026-08-27,Aug,8,Q3 2026,West,Mumbai,Jewellery,CaratLane,Brand Store,5,6042.96,113551.44,13406.24
+TTN-2026-0304,2026-08-27,Aug,8,Q3 2026,South,Chennai,Jewellery,Tanishq,Online / D2C,5,16164.21,333329.77,49068.35
+TTN-2026-0305,2026-08-28,Aug,8,Q3 2026,South,Hyderabad,Emerging Businesses,Skinn,Online / D2C,8,2477.22,17460.96,4311.91
+TTN-2026-0306,2026-08-28,Aug,8,Q3 2026,South,Bengaluru,Jewellery,CaratLane,Brand Store,3,4943.79,69223.54,7105.93
+TTN-2026-0307,2026-08-29,Aug,8,Q3 2026,West,Mumbai,Jewellery,Mia by Tanishq,Online / D2C,2,2930.14,33725.28,4365.35
+TTN-2026-0308,2026-09-02,Sep,9,Q3 2026,West,Pune,Watches & Wearables,Titan Watches,Online / D2C,16,13684.81,71984.29,15887.61
+TTN-2026-0309,2026-09-02,Sep,9,Q3 2026,South,Hyderabad,Jewellery,Mia by Tanishq,Online / D2C,3,2649.7,56444.14,9275.22
+TTN-2026-0310,2026-09-03,Sep,9,Q3 2026,South,Bengaluru,Jewellery,Mia by Tanishq,Brand Store,5,6354.81,85476.42,11055.94
+TTN-2026-0311,2026-09-03,Sep,9,Q3 2026,West,Mumbai,Jewellery,Tanishq,Multi-Brand Retail,5,18384.27,295566.35,35020.33
+TTN-2026-0312,2026-09-03,Sep,9,Q3 2026,South,Bengaluru,Emerging Businesses,Taneira,Multi-Brand Retail,7,5622.83,65431.16,12381.33
+TTN-2026-0313,2026-09-04,Sep,9,Q3 2026,North,Delhi NCR,Watches & Wearables,Titan Watches,Brand Store,4,1511.94,19247.41,3948.46
+TTN-2026-0314,2026-09-04,Sep,9,Q3 2026,West,Ahmedabad,Emerging Businesses,Taneira,Brand Store,2,2101.81,19006.52,3997.71
+TTN-2026-0315,2026-09-05,Sep,9,Q3 2026,West,Mumbai,Watches & Wearables,Titan Watches,Brand Store,11,4050.8,55047.31,11309.65
+TTN-2026-0316,2026-09-05,Sep,9,Q3 2026,South,Bengaluru,Watches & Wearables,Fastrack,Multi-Brand Retail,6,2117.97,16851.8,3131.86
+TTN-2026-0317,2026-09-07,Sep,9,Q3 2026,South,Bengaluru,Jewellery,Tanishq,Brand Store,3,12337.32,209208.27,27283.46
+TTN-2026-0318,2026-09-07,Sep,9,Q3 2026,West,Pune,Jewellery,Mia by Tanishq,Online / D2C,2,2357.57,33280.01,4109.51
+TTN-2026-0319,2026-09-08,Sep,9,Q3 2026,North,Delhi NCR,Watches & Wearables,Titan Watches,Online / D2C,16,13656.21,73598.08,15768.24
+TTN-2026-0320,2026-09-08,Sep,9,Q3 2026,North,Delhi NCR,Watches & Wearables,Sonata,Brand Store,17,3171.31,20666.39,3473.08
+TTN-2026-0321,2026-09-08,Sep,9,Q3 2026,West,Mumbai,Watches & Wearables,Titan Watches,Multi-Brand Retail,9,5356.04,50816.18,11177.3
+TTN-2026-0322,2026-09-10,Sep,9,Q3 2026,South,Chennai,Jewellery,Tanishq,Brand Store,2,4480.99,134649.29,19883.19
+TTN-2026-0323,2026-09-12,Sep,9,Q3 2026,North,Delhi NCR,Jewellery,Tanishq,Multi-Brand Retail,2,8044.52,134695.35,18390.73
+TTN-2026-0324,2026-09-13,Sep,9,Q3 2026,North,Delhi NCR,EyeCare,Titan Eye+,Brand Store,9,4219.05,24516.05,5012.26
+TTN-2026-0325,2026-09-13,Sep,9,Q3 2026,North,Delhi NCR,Watches & Wearables,Sonata,Online / D2C,2,396.44,2321.36,453.16
+TTN-2026-0326,2026-09-13,Sep,9,Q3 2026,West,Ahmedabad,Jewellery,Mia by Tanishq,Online / D2C,5,7033.16,95277.33,12510.43
+TTN-2026-0327,2026-09-13,Sep,9,Q3 2026,South,Bengaluru,Jewellery,Tanishq,Brand Store,1,3619.97,70771.5,10345.14
+TTN-2026-0328,2026-09-13,Sep,9,Q3 2026,North,Delhi NCR,Jewellery,Mia by Tanishq,Brand Store,2,2265.8,31543.62,4965.86
+TTN-2026-0329,2026-09-14,Sep,9,Q3 2026,South,Hyderabad,Emerging Businesses,Skinn,Multi-Brand Retail,5,1891.9,11726.18,2810.54
+TTN-2026-0330,2026-09-14,Sep,9,Q3 2026,East,Kolkata,Jewellery,CaratLane,Online / D2C,1,1028.61,22734.13,2698.84
+TTN-2026-0331,2026-09-15,Sep,9,Q3 2026,West,Mumbai,Watches & Wearables,Fastrack,Online / D2C,13,3515.1,35641.64,7620.16
+TTN-2026-0332,2026-09-15,Sep,9,Q3 2026,South,Chennai,Watches & Wearables,Titan Watches,Brand Store,6,4126.93,27313.96,6021.4
+TTN-2026-0333,2026-09-15,Sep,9,Q3 2026,West,Mumbai,Watches & Wearables,Fastrack,Multi-Brand Retail,17,6884.1,39067.55,6933.94
+TTN-2026-0334,2026-09-15,Sep,9,Q3 2026,West,Pune,Emerging Businesses,Skinn,Online / D2C,8,1324.87,17027.84,4290.35
+TTN-2026-0335,2026-09-15,Sep,9,Q3 2026,South,Hyderabad,Jewellery,Tanishq,Brand Store,1,2350.83,73924.21,8793.49
+TTN-2026-0336,2026-09-16,Sep,9,Q3 2026,South,Chennai,Jewellery,Tanishq,Brand Store,3,8576.45,182292.59,26356.69
+TTN-2026-0337,2026-09-16,Sep,9,Q3 2026,South,Bengaluru,Watches & Wearables,Titan Watches,Online / D2C,12,4453.08,67178.15,13507.45
+TTN-2026-0338,2026-09-17,Sep,9,Q3 2026,East,Kolkata,Jewellery,Tanishq,Brand Store,5,12131.97,300429.91,45472.36
+TTN-2026-0339,2026-09-20,Sep,9,Q3 2026,West,Ahmedabad,Jewellery,Mia by Tanishq,Brand Store,1,433.23,17741.64,2648.67
+TTN-2026-0340,2026-09-20,Sep,9,Q3 2026,West,Mumbai,Jewellery,Tanishq,Brand Store,3,5583.28,210882.82,26988.09
+TTN-2026-0341,2026-09-20,Sep,9,Q3 2026,West,Mumbai,EyeCare,Titan Eye+,Brand Store,4,1074.88,14127.32,2766.48
+TTN-2026-0342,2026-09-23,Sep,9,Q3 2026,East,Kolkata,Jewellery,Tanishq,Brand Store,3,12012.28,212767.55,32352.94
+TTN-2026-0343,2026-09-23,Sep,9,Q3 2026,West,Mumbai,Watches & Wearables,Titan Watches,Online / D2C,3,2622.14,15535.18,3681.71
+TTN-2026-0344,2026-09-23,Sep,9,Q3 2026,West,Ahmedabad,Jewellery,CaratLane,Brand Store,4,4209.77,105615.0,13066.75
+TTN-2026-0345,2026-09-24,Sep,9,Q3 2026,South,Bengaluru,Watches & Wearables,Titan Watches,Brand Store,16,13357.54,71409.67,14227.03
+TTN-2026-0346,2026-09-24,Sep,9,Q3 2026,South,Chennai,Watches & Wearables,Sonata,Online / D2C,15,3144.03,20039.01,3657.29
+TTN-2026-0347,2026-09-26,Sep,9,Q3 2026,South,Bengaluru,Jewellery,CaratLane,Online / D2C,1,1212.61,22951.12,2694.18
+TTN-2026-0348,2026-09-26,Sep,9,Q3 2026,East,Kolkata,Emerging Businesses,Skinn,Brand Store,2,695.52,4708.94,1070.65
+TTN-2026-0349,2026-09-28,Sep,9,Q3 2026,North,Delhi NCR,Jewellery,Tanishq,Multi-Brand Retail,4,16750.61,264646.2,33170.64
+TTN-2026-0350,2026-09-28,Sep,9,Q3 2026,South,Bengaluru,Watches & Wearables,Sonata,Multi-Brand Retail,14,1406.21,20671.82,4088.25
+TTN-2026-0351,2026-09-30,Sep,9,Q3 2026,South,Hyderabad,Jewellery,Mia by Tanishq,Online / D2C,4,3575.89,74657.45,11081.91
+TTN-2026-0352,2026-10-01,Oct,10,Q4 2026,South,Hyderabad,Watches & Wearables,Titan Watches,Online / D2C,12,10996.97,63509.97,14286.14
+TTN-2026-0353,2026-10-01,Oct,10,Q4 2026,South,Bengaluru,Jewellery,Tanishq,Brand Store,1,2623.12,58749.18,7693.47
+TTN-2026-0354,2026-10-01,Oct,10,Q4 2026,South,Chennai,Jewellery,CaratLane,Brand Store,5,7711.16,110903.38,15492.19
+TTN-2026-0355,2026-10-02,Oct,10,Q4 2026,South,Hyderabad,Jewellery,CaratLane,Brand Store,4,5460.25,102624.17,12272.72
+TTN-2026-0356,2026-10-02,Oct,10,Q4 2026,East,Kolkata,Watches & Wearables,Titan Watches,Online / D2C,12,8160.26,59307.43,12145.08
+TTN-2026-0357,2026-10-03,Oct,10,Q4 2026,North,Delhi NCR,Jewellery,Tanishq,Multi-Brand Retail,3,10937.04,180055.99,23923.27
+TTN-2026-0358,2026-10-03,Oct,10,Q4 2026,West,Pune,Watches & Wearables,Fastrack,Multi-Brand Retail,9,2912.51,21021.82,4578.04
+TTN-2026-0359,2026-10-03,Oct,10,Q4 2026,West,Mumbai,Jewellery,Tanishq,Brand Store,7,18120.29,424395.43,64294.38
+TTN-2026-0360,2026-10-04,Oct,10,Q4 2026,South,Hyderabad,Watches & Wearables,Titan Watches,Brand Store,13,10462.07,74776.95,15975.28
+TTN-2026-0361,2026-10-04,Oct,10,Q4 2026,West,Mumbai,Watches & Wearables,Titan Watches,Online / D2C,7,4685.73,40102.08,8743.71
+TTN-2026-0362,2026-10-04,Oct,10,Q4 2026,East,Kolkata,Jewellery,Mia by Tanishq,Multi-Brand Retail,6,5826.25,114415.92,13164.06
+TTN-2026-0363,2026-10-05,Oct,10,Q4 2026,West,Mumbai,Jewellery,Tanishq,Online / D2C,6,34832.73,369534.4,52062.6
+TTN-2026-0364,2026-10-05,Oct,10,Q4 2026,North,Delhi NCR,Jewellery,Tanishq,Brand Store,3,14415.61,177970.02,21262.25
+TTN-2026-0365,2026-10-07,Oct,10,Q4 2026,West,Pune,Jewellery,Tanishq,Brand Store,6,20926.68,364737.84,47229.19
+TTN-2026-0366,2026-10-07,Oct,10,Q4 2026,West,Mumbai,Jewellery,Tanishq,Brand Store,4,12379.71,258392.15,34224.76
+TTN-2026-0367,2026-10-07,Oct,10,Q4 2026,East,Kolkata,Emerging Businesses,Taneira,Brand Store,10,15014.83,88321.26,21371.42
+TTN-2026-0368,2026-10-08,Oct,10,Q4 2026,West,Mumbai,Jewellery,Tanishq,Online / D2C,1,3685.51,59913.2,7018.86
+TTN-2026-0369,2026-10-08,Oct,10,Q4 2026,North,Delhi NCR,Watches & Wearables,Fastrack,Multi-Brand Retail,17,5581.35,47301.53,9976.77
+TTN-2026-0370,2026-10-09,Oct,10,Q4 2026,South,Hyderabad,Jewellery,CaratLane,Online / D2C,4,4410.12,87294.15,10483.62
+TTN-2026-0371,2026-10-09,Oct,10,Q4 2026,South,Hyderabad,EyeCare,Titan Eye+,Brand Store,2,557.41,5501.8,1039.98
+TTN-2026-0372,2026-10-10,Oct,10,Q4 2026,South,Hyderabad,EyeCare,Titan Eye+,Online / D2C,3,1290.67,9089.19,1688.98
+TTN-2026-0373,2026-10-10,Oct,10,Q4 2026,North,Delhi NCR,Jewellery,Tanishq,Brand Store,2,11670.07,130210.55,19001.45
+TTN-2026-0374,2026-10-10,Oct,10,Q4 2026,West,Mumbai,Jewellery,Tanishq,Brand Store,5,18726.19,342619.75,47006.91
+TTN-2026-0375,2026-10-11,Oct,10,Q4 2026,South,Bengaluru,Jewellery,CaratLane,Online / D2C,4,10548.92,108172.96,14002.03
+TTN-2026-0376,2026-10-12,Oct,10,Q4 2026,South,Bengaluru,EyeCare,Titan Eye+,Brand Store,14,5388.67,39439.1,8145.2
+TTN-2026-0377,2026-10-12,Oct,10,Q4 2026,South,Bengaluru,Watches & Wearables,Sonata,Online / D2C,18,3912.25,19884.58,3491.49
+TTN-2026-0378,2026-10-12,Oct,10,Q4 2026,South,Hyderabad,Jewellery,Tanishq,Multi-Brand Retail,2,8055.03,136091.98,17811.79
+TTN-2026-0379,2026-10-12,Oct,10,Q4 2026,West,Mumbai,Jewellery,Tanishq,Brand Store,6,14798.64,354975.72,49624.28
+TTN-2026-0380,2026-10-13,Oct,10,Q4 2026,West,Ahmedabad,Watches & Wearables,Sonata,Online / D2C,11,2395.85,12219.48,2072.55
+TTN-2026-0381,2026-10-13,Oct,10,Q4 2026,West,Mumbai,Watches & Wearables,Fastrack,Multi-Brand Retail,2,827.59,5650.53,1234.28
+TTN-2026-0382,2026-10-13,Oct,10,Q4 2026,South,Chennai,Jewellery,CaratLane,Brand Store,7,8322.08,186336.48,20764.52
+TTN-2026-0383,2026-10-13,Oct,10,Q4 2026,East,Kolkata,Jewellery,Tanishq,Online / D2C,5,25498.84,343878.62,53211.76
+TTN-2026-0384,2026-10-13,Oct,10,Q4 2026,South,Chennai,Jewellery,Tanishq,Brand Store,1,3085.12,66485.93,7838.95
+TTN-2026-0385,2026-10-14,Oct,10,Q4 2026,West,Pune,Jewellery,CaratLane,Multi-Brand Retail,3,3723.45,65962.74,7483.59
+TTN-2026-0386,2026-10-16,Oct,10,Q4 2026,South,Bengaluru,Jewellery,CaratLane,Online / D2C,1,1534.24,24029.33,2683.37
+TTN-2026-0387,2026-10-16,Oct,10,Q4 2026,East,Kolkata,Jewellery,Tanishq,Online / D2C,5,32812.98,351482.68,52402.8
+TTN-2026-0388,2026-10-17,Oct,10,Q4 2026,South,Hyderabad,EyeCare,Titan Eye+,Brand Store,6,2689.44,18540.76,3695.09
+TTN-2026-0389,2026-10-17,Oct,10,Q4 2026,West,Mumbai,Jewellery,CaratLane,Online / D2C,3,5552.87,68252.97,7223.24
+TTN-2026-0390,2026-10-18,Oct,10,Q4 2026,West,Pune,Watches & Wearables,Titan Watches,Brand Store,17,14291.68,74526.39,14028.28
+TTN-2026-0391,2026-10-18,Oct,10,Q4 2026,West,Pune,Watches & Wearables,Sonata,Online / D2C,7,1181.47,8887.09,1796.82
+TTN-2026-0392,2026-10-18,Oct,10,Q4 2026,South,Bengaluru,Watches & Wearables,Titan Watches,Brand Store,14,14104.49,78475.52,14879.52
+TTN-2026-0393,2026-10-18,Oct,10,Q4 2026,West,Pune,EyeCare,Titan Eye+,Brand Store,7,3108.85,22780.5,3973.98
+TTN-2026-0394,2026-10-19,Oct,10,Q4 2026,East,Kolkata,Watches & Wearables,Titan Watches,Brand Store,17,8760.64,82580.11,18962.39
+TTN-2026-0395,2026-10-22,Oct,10,Q4 2026,North,Delhi NCR,Jewellery,CaratLane,Online / D2C,6,13736.51,145170.39,16498.56
+TTN-2026-0396,2026-10-23,Oct,10,Q4 2026,East,Kolkata,Jewellery,Mia by Tanishq,Online / D2C,6,5838.56,104165.32,13357.18
+TTN-2026-0397,2026-10-24,Oct,10,Q4 2026,South,Hyderabad,Watches & Wearables,Titan Watches,Online / D2C,12,10289.57,63532.86,11951.03
+TTN-2026-0398,2026-10-25,Oct,10,Q4 2026,South,Bengaluru,EyeCare,Titan Eye+,Brand Store,5,1952.18,13789.81,2487.13
+TTN-2026-0399,2026-10-31,Oct,10,Q4 2026,North,Delhi NCR,Watches & Wearables,Titan Watches,Online / D2C,23,17455.81,100349.6,21722.05
+TTN-2026-0400,2026-11-01,Nov,11,Q4 2026,South,Chennai,Jewellery,Tanishq,Online / D2C,1,4145.59,60113.16,10155.59
+TTN-2026-0401,2026-11-01,Nov,11,Q4 2026,South,Bengaluru,Watches & Wearables,Fastrack,Online / D2C,18,5088.46,42633.89,8130.85
+TTN-2026-0402,2026-11-02,Nov,11,Q4 2026,South,Hyderabad,Jewellery,Tanishq,Multi-Brand Retail,2,8558.11,124504.89,18839.84
+TTN-2026-0403,2026-11-02,Nov,11,Q4 2026,West,Mumbai,Watches & Wearables,Fastrack,Brand Store,14,4727.61,34424.82,7028.07
+TTN-2026-0404,2026-11-02,Nov,11,Q4 2026,West,Mumbai,Jewellery,Tanishq,Brand Store,6,32753.97,412563.94,45166.89
+TTN-2026-0405,2026-11-02,Nov,11,Q4 2026,South,Chennai,Watches & Wearables,Titan Watches,Multi-Brand Retail,20,12988.1,115172.62,23649.02
+TTN-2026-0406,2026-11-03,Nov,11,Q4 2026,West,Ahmedabad,Jewellery,Tanishq,Multi-Brand Retail,6,31664.01,427209.9,54640.29
+TTN-2026-0407,2026-11-03,Nov,11,Q4 2026,South,Hyderabad,EyeCare,Titan Eye+,Online / D2C,15,8731.81,41036.84,7822.7
+TTN-2026-0408,2026-11-03,Nov,11,Q4 2026,South,Chennai,Watches & Wearables,Titan Watches,Multi-Brand Retail,6,3042.58,33741.25,6554.69
+TTN-2026-0409,2026-11-04,Nov,11,Q4 2026,North,Delhi NCR,Jewellery,CaratLane,Online / D2C,4,9263.97,104679.66,14771.22
+TTN-2026-0410,2026-11-05,Nov,11,Q4 2026,North,Delhi NCR,Emerging Businesses,Taneira,Brand Store,4,5029.39,36444.75,7565.06
+TTN-2026-0411,2026-11-05,Nov,11,Q4 2026,South,Chennai,Jewellery,CaratLane,Online / D2C,3,5484.89,67161.23,9962.97
+TTN-2026-0412,2026-11-05,Nov,11,Q4 2026,West,Mumbai,Jewellery,Tanishq,Online / D2C,1,4247.98,66131.89,9298.42
+TTN-2026-0413,2026-11-06,Nov,11,Q4 2026,East,Kolkata,Jewellery,Tanishq,Brand Store,5,22298.75,350498.39,40347.98
+TTN-2026-0414,2026-11-07,Nov,11,Q4 2026,East,Kolkata,Jewellery,Tanishq,Brand Store,3,13000.71,166810.44,23557.76
+TTN-2026-0415,2026-11-07,Nov,11,Q4 2026,South,Chennai,Emerging Businesses,Taneira,Brand Store,7,7287.81,54432.93,10502.76
+TTN-2026-0416,2026-11-07,Nov,11,Q4 2026,South,Bengaluru,Jewellery,Tanishq,Brand Store,6,31362.16,368002.35,47297.09
+TTN-2026-0417,2026-11-07,Nov,11,Q4 2026,South,Bengaluru,EyeCare,Titan Eye+,Brand Store,13,3922.22,43555.5,7658.73
+TTN-2026-0418,2026-11-08,Nov,11,Q4 2026,West,Pune,Watches & Wearables,Titan Watches,Multi-Brand Retail,5,2829.53,23058.28,4654.91
+TTN-2026-0419,2026-11-08,Nov,11,Q4 2026,South,Hyderabad,Watches & Wearables,Fastrack,Brand Store,13,3213.61,35059.07,6687.43
+TTN-2026-0420,2026-11-09,Nov,11,Q4 2026,South,Bengaluru,Watches & Wearables,Fastrack,Online / D2C,8,2184.79,19586.63,4191.43
+TTN-2026-0421,2026-11-09,Nov,11,Q4 2026,West,Mumbai,Watches & Wearables,Sonata,Online / D2C,19,3854.85,20693.69,3268.56
+TTN-2026-0422,2026-11-09,Nov,11,Q4 2026,North,Delhi NCR,Watches & Wearables,Titan Watches,Brand Store,4,4224.54,21987.81,5240.53
+TTN-2026-0423,2026-11-10,Nov,11,Q4 2026,West,Mumbai,Jewellery,Tanishq,Multi-Brand Retail,4,17355.68,237591.69,26505.01
+TTN-2026-0424,2026-11-10,Nov,11,Q4 2026,West,Mumbai,EyeCare,Titan Eye+,Brand Store,5,1467.55,16216.66,2925.75
+TTN-2026-0425,2026-11-10,Nov,11,Q4 2026,South,Bengaluru,Watches & Wearables,Titan Watches,Brand Store,17,18884.03,88470.92,19543.97
+TTN-2026-0426,2026-11-10,Nov,11,Q4 2026,West,Pune,Jewellery,Tanishq,Brand Store,1,4370.32,57161.56,7621.61
+TTN-2026-0427,2026-11-10,Nov,11,Q4 2026,West,Ahmedabad,Jewellery,CaratLane,Online / D2C,1,1590.5,25237.84,2784.45
+TTN-2026-0428,2026-11-12,Nov,11,Q4 2026,East,Kolkata,Jewellery,Mia by Tanishq,Brand Store,7,8316.31,107479.16,12362.84
+TTN-2026-0429,2026-11-12,Nov,11,Q4 2026,South,Hyderabad,Jewellery,Tanishq,Brand Store,6,31922.63,340655.98,51361.93
+TTN-2026-0430,2026-11-12,Nov,11,Q4 2026,South,Bengaluru,Watches & Wearables,Titan Watches,Multi-Brand Retail,11,7617.81,59229.77,12838.27
+TTN-2026-0431,2026-11-13,Nov,11,Q4 2026,North,Delhi NCR,Emerging Businesses,Skinn,Brand Store,5,1386.59,12098.95,2800.28
+TTN-2026-0432,2026-11-13,Nov,11,Q4 2026,South,Bengaluru,EyeCare,Titan Eye+,Brand Store,14,4628.09,45982.77,7879.08
+TTN-2026-0433,2026-11-14,Nov,11,Q4 2026,South,Chennai,Jewellery,Tanishq,Brand Store,3,12786.81,193698.32,27404.25
+TTN-2026-0434,2026-11-15,Nov,11,Q4 2026,West,Pune,Jewellery,Mia by Tanishq,Brand Store,1,1511.03,18137.84,2275.63
+TTN-2026-0435,2026-11-15,Nov,11,Q4 2026,West,Mumbai,Watches & Wearables,Fastrack,Brand Store,22,7664.93,64370.35,13774.93
+TTN-2026-0436,2026-11-18,Nov,11,Q4 2026,North,Delhi NCR,Jewellery,CaratLane,Brand Store,7,11639.16,167628.0,16306.92
+TTN-2026-0437,2026-11-18,Nov,11,Q4 2026,West,Mumbai,Jewellery,CaratLane,Online / D2C,6,6744.53,153941.93,14257.96
+TTN-2026-0438,2026-11-18,Nov,11,Q4 2026,South,Chennai,Watches & Wearables,Fastrack,Online / D2C,6,3537.79,16304.72,2879.27
+TTN-2026-0439,2026-11-18,Nov,11,Q4 2026,South,Bengaluru,Jewellery,Tanishq,Brand Store,1,4732.44,70284.16,8661.75
+TTN-2026-0440,2026-11-19,Nov,11,Q4 2026,North,Delhi NCR,Emerging Businesses,Skinn,Online / D2C,6,1652.13,12334.94,3009.37
+TTN-2026-0441,2026-11-19,Nov,11,Q4 2026,West,Ahmedabad,Jewellery,Tanishq,Brand Store,2,8311.14,123216.83,17717.81
+TTN-2026-0442,2026-11-20,Nov,11,Q4 2026,South,Bengaluru,Watches & Wearables,Titan Watches,Brand Store,12,7376.32,66998.35,15376.31
+TTN-2026-0443,2026-11-21,Nov,11,Q4 2026,West,Pune,Jewellery,Tanishq,Brand Store,6,39259.04,412021.74,59106.14
+TTN-2026-0444,2026-11-21,Nov,11,Q4 2026,North,Delhi NCR,Jewellery,CaratLane,Multi-Brand Retail,3,3430.39,78789.19,8061.27
+TTN-2026-0445,2026-11-21,Nov,11,Q4 2026,South,Chennai,Watches & Wearables,Fastrack,Multi-Brand Retail,4,1716.1,8573.6,1655.93
+TTN-2026-0446,2026-11-23,Nov,11,Q4 2026,South,Chennai,Jewellery,Mia by Tanishq,Brand Store,4,5478.58,60310.35,7888.43
+TTN-2026-0447,2026-11-25,Nov,11,Q4 2026,North,Delhi NCR,Jewellery,Tanishq,Online / D2C,2,7762.56,123286.88,16704.92
+TTN-2026-0448,2026-11-25,Nov,11,Q4 2026,North,Delhi NCR,Jewellery,Mia by Tanishq,Online / D2C,3,2863.69,58023.53,8048.92
+TTN-2026-0449,2026-11-26,Nov,11,Q4 2026,West,Pune,Jewellery,CaratLane,Online / D2C,4,5304.89,91195.23,9563.06
+TTN-2026-0450,2026-11-27,Nov,11,Q4 2026,South,Bengaluru,Jewellery,Tanishq,Brand Store,7,20269.58,417544.4,61539.87
+TTN-2026-0451,2026-11-28,Nov,11,Q4 2026,West,Pune,Jewellery,Tanishq,Brand Store,7,40461.77,440111.66,60419.73
+TTN-2026-0452,2026-11-29,Nov,11,Q4 2026,East,Kolkata,Jewellery,Tanishq,Online / D2C,5,34217.02,354778.9,53133.26
+TTN-2026-0453,2026-11-29,Nov,11,Q4 2026,South,Hyderabad,EyeCare,Titan Eye+,Online / D2C,15,8595.64,40576.52,7737.53
+TTN-2026-0454,2026-12-01,Dec,12,Q4 2026,North,Delhi NCR,EyeCare,Titan Eye+,Online / D2C,13,3317.18,43313.8,7657.51
+TTN-2026-0455,2026-12-03,Dec,12,Q4 2026,North,Delhi NCR,Emerging Businesses,Taneira,Online / D2C,12,15371.55,106285.77,24919.17
+TTN-2026-0456,2026-12-05,Dec,12,Q4 2026,South,Bengaluru,Jewellery,Tanishq,Multi-Brand Retail,5,9479.96,341094.94,44562.75
+TTN-2026-0457,2026-12-06,Dec,12,Q4 2026,South,Hyderabad,Jewellery,CaratLane,Online / D2C,5,4947.45,115227.94,11386.65
+TTN-2026-0458,2026-12-07,Dec,12,Q4 2026,West,Mumbai,Jewellery,Mia by Tanishq,Online / D2C,4,2690.28,66119.39,9374.25
+TTN-2026-0459,2026-12-08,Dec,12,Q4 2026,South,Bengaluru,Watches & Wearables,Titan Watches,Brand Store,12,11163.9,68253.28,14352.56
+TTN-2026-0460,2026-12-09,Dec,12,Q4 2026,South,Bengaluru,Watches & Wearables,Fastrack,Online / D2C,18,6817.16,51056.76,9257.79
+TTN-2026-0461,2026-12-12,Dec,12,Q4 2026,North,Delhi NCR,Watches & Wearables,Titan Watches,Online / D2C,6,3364.57,35318.16,7181.61
+TTN-2026-0462,2026-12-12,Dec,12,Q4 2026,West,Mumbai,Watches & Wearables,Fastrack,Online / D2C,15,4167.67,36715.24,7433.43
+TTN-2026-0463,2026-12-12,Dec,12,Q4 2026,North,Delhi NCR,Watches & Wearables,Titan Watches,Brand Store,8,6344.72,40418.87,7518.91
+TTN-2026-0464,2026-12-13,Dec,12,Q4 2026,West,Pune,Jewellery,Tanishq,Brand Store,4,15915.39,294777.97,38776.17
+TTN-2026-0465,2026-12-13,Dec,12,Q4 2026,North,Delhi NCR,Emerging Businesses,Taneira,Brand Store,7,4659.38,64544.81,15044.06
+TTN-2026-0466,2026-12-15,Dec,12,Q4 2026,North,Delhi NCR,Watches & Wearables,Sonata,Brand Store,7,898.34,8081.32,1350.19
+TTN-2026-0467,2026-12-16,Dec,12,Q4 2026,West,Mumbai,Emerging Businesses,Taneira,Online / D2C,7,4427.64,62754.53,13233.31
+TTN-2026-0468,2026-12-16,Dec,12,Q4 2026,South,Hyderabad,Watches & Wearables,Titan Watches,Brand Store,15,12695.62,78217.86,15569.38
+TTN-2026-0469,2026-12-16,Dec,12,Q4 2026,West,Ahmedabad,Jewellery,Tanishq,Online / D2C,6,19681.59,396188.08,51329.61
+TTN-2026-0470,2026-12-16,Dec,12,Q4 2026,West,Mumbai,Jewellery,Tanishq,Brand Store,2,6496.11,143400.33,24430.25
+TTN-2026-0471,2026-12-18,Dec,12,Q4 2026,South,Hyderabad,EyeCare,Titan Eye+,Brand Store,12,2560.8,37336.05,5799.45
+TTN-2026-0472,2026-12-18,Dec,12,Q4 2026,West,Ahmedabad,Watches & Wearables,Titan Watches,Brand Store,15,7126.71,90195.45,17813.07
+TTN-2026-0473,2026-12-18,Dec,12,Q4 2026,South,Chennai,Watches & Wearables,Titan Watches,Multi-Brand Retail,6,4894.42,34632.42,6799.03
+TTN-2026-0474,2026-12-18,Dec,12,Q4 2026,South,Hyderabad,Watches & Wearables,Fastrack,Multi-Brand Retail,5,1681.25,11858.97,2412.16
+TTN-2026-0475,2026-12-20,Dec,12,Q4 2026,South,Bengaluru,Jewellery,Mia by Tanishq,Brand Store,6,2767.41,114879.63,15186.43
+TTN-2026-0476,2026-12-20,Dec,12,Q4 2026,West,Pune,Jewellery,Tanishq,Brand Store,5,17513.56,285213.47,38004.24
+TTN-2026-0477,2026-12-21,Dec,12,Q4 2026,South,Bengaluru,Watches & Wearables,Sonata,Brand Store,5,863.47,7243.57,1371.53
+TTN-2026-0478,2026-12-21,Dec,12,Q4 2026,South,Chennai,Jewellery,Mia by Tanishq,Brand Store,4,2845.98,75603.93,9647.89
+TTN-2026-0479,2026-12-22,Dec,12,Q4 2026,East,Kolkata,Jewellery,Tanishq,Brand Store,2,4410.92,137825.97,18619.31
+TTN-2026-0480,2026-12-23,Dec,12,Q4 2026,West,Pune,Watches & Wearables,Sonata,Online / D2C,17,3709.64,22487.41,4367.02
+TTN-2026-0481,2026-12-23,Dec,12,Q4 2026,South,Bengaluru,Jewellery,Tanishq,Brand Store,5,8362.6,315600.5,45512.05
+TTN-2026-0482,2026-12-23,Dec,12,Q4 2026,West,Mumbai,Jewellery,Tanishq,Online / D2C,1,2881.54,66699.08,8701.9
+TTN-2026-0483,2026-12-24,Dec,12,Q4 2026,South,Hyderabad,Jewellery,Tanishq,Brand Store,3,12881.11,172927.81,19786.0
+TTN-2026-0484,2026-12-24,Dec,12,Q4 2026,West,Mumbai,Jewellery,Mia by Tanishq,Online / D2C,6,6763.26,91716.24,14854.23
+TTN-2026-0485,2026-12-24,Dec,12,Q4 2026,South,Bengaluru,Jewellery,Tanishq,Online / D2C,4,13677.16,272006.53,35331.4
+TTN-2026-0486,2026-12-25,Dec,12,Q4 2026,West,Mumbai,Jewellery,Mia by Tanishq,Brand Store,5,2028.84,80749.02,9845.19
+TTN-2026-0487,2026-12-25,Dec,12,Q4 2026,South,Chennai,Jewellery,CaratLane,Online / D2C,7,4712.75,194951.15,21341.94
+TTN-2026-0488,2026-12-25,Dec,12,Q4 2026,West,Mumbai,Jewellery,CaratLane,Brand Store,3,2214.86,81283.15,8622.96
+TTN-2026-0489,2026-12-25,Dec,12,Q4 2026,North,Delhi NCR,Jewellery,Tanishq,Online / D2C,1,3141.85,67830.71,8800.06
+TTN-2026-0490,2026-12-26,Dec,12,Q4 2026,West,Mumbai,Jewellery,Mia by Tanishq,Brand Store,5,2140.68,87389.23,11568.58
+TTN-2026-0491,2026-12-26,Dec,12,Q4 2026,South,Chennai,Jewellery,Tanishq,Brand Store,5,17975.06,335297.71,51417.81
+TTN-2026-0492,2026-12-28,Dec,12,Q4 2026,East,Kolkata,Jewellery,CaratLane,Brand Store,1,1320.09,27148.91,2048.77
+TTN-2026-0493,2026-12-28,Dec,12,Q4 2026,West,Mumbai,Jewellery,CaratLane,Brand Store,4,5199.09,107768.47,12706.74
+TTN-2026-0494,2026-12-29,Dec,12,Q4 2026,East,Kolkata,Jewellery,Tanishq,Brand Store,2,4867.71,118208.76,14890.72
+TTN-2026-0495,2026-12-29,Dec,12,Q4 2026,West,Ahmedabad,Jewellery,Mia by Tanishq,Brand Store,6,2682.2,105141.24,13238.22
+TTN-2026-0496,2026-12-30,Dec,12,Q4 2026,South,Hyderabad,Jewellery,Tanishq,Online / D2C,2,7669.4,131584.09,20375.46
+TTN-2026-0497,2026-12-30,Dec,12,Q4 2026,South,Chennai,Watches & Wearables,Titan Watches,Brand Store,13,6673.39,73216.82,15253.88
+TTN-2026-0498,2026-12-30,Dec,12,Q4 2026,North,Delhi NCR,Watches & Wearables,Titan Watches,Multi-Brand Retail,17,7551.35,105466.44,22166.4
+TTN-2026-0499,2026-12-31,Dec,12,Q4 2026,West,Mumbai,Jewellery,Tanishq,Brand Store,1,4459.07,59454.14,8438.23
+TTN-2026-0500,2026-12-31,Dec,12,Q4 2026,South,Hyderabad,Jewellery,CaratLane,Online / D2C,1,892.39,25589.14,2508.7
